@@ -1,0 +1,1114 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.css"
+        integrity="sha512-UTNP5BXLIptsaj5WdKFrkFov94lDx+eBvbKyoe1YAfjeRPC+gT5kyZ10kOHCfNZqEui1sxmqvodNUx3KbuYI/A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+        integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/charts.css/dist/charts.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/flickity@3.0.0/css/flickity.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/iconsax-font-icon@1.1.0/dist/icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.css"
+        integrity="sha512-OTcub78R3msOCtY3Tc6FzeDJ8N9qvQn1Ph49ou13xgA9VsH9+LRxoFU6EqLhW4+PKRfU+/HReXmSZXHEkpYoOA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../CSS/graduation.css">
+</head>
+
+<body>
+    <header class="sticky-top bg-white ">
+        <nav class="navbar navbar-expand-lg position-relative">
+            <div class="container">
+                <a class="navbar-brand col-2" href="#"><img src="../IMG/download.png" class="w-70"></a>
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav col-9">
+                        <li class="nav-item dropdown position-static">
+                            <a class="nav-link dropdown-toggle txt-blck-blu font-f" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Home
+                            </a>
+                            <div class="dropdown-menu position-absolute w-100">
+                                <div class=" d-flex flex-wrap bg-gradient-white-blu justify-content-around">
+                                    <div class="card col-2 align-items-center  p-3 py-3">
+                                        <img src="../IMG/home 1.webp" class="card-img-top mini-crd" alt="...">
+                                        <div class="card-body font-f">
+                                            <a href="../HTML/Graduation.html" class="icon-link">General Home 1</a>
+                                        </div>
+                                    </div>
+                                    <div class="card col-2 align-items-center  p-3 py-3">
+                                        <img src="../IMG/home 2.webp" class="card-img-top mini-crd" alt="...">
+                                        <a href="../HTML/Graduation.html" class="icon-link font-f">General Home 2</a>
+                                    </div>
+                                    <div class="card col-2 align-items-center  p-3 py-3">
+                                        <img src="../IMG/Dental.webp" class="card-img-top mini-crd" alt="...">
+                                        <div class="card-body">
+                                            <a href="#" class="icon-link font-f">Dental</a>
+                                        </div>
+                                    </div>
+                                    <div class="card col-2 align-items-center  p-3 py-3">
+                                        <img src="../IMG/pediatrics.webp" class="card-img-top mini-crd" alt="...">
+                                        <div class="card-body">
+                                            <a href="#" class="icon-link font-f">Peadeatrics</a>
+                                        </div>
+                                    </div>
+                                    <div class="card col-2 align-items-center  p-3 py-3">
+                                        <img src="../IMG/ENT.webp" class="card-img-top mini-crd" alt="...">
+                                        <div class="card-body">
+                                            <a href="#" class="icon-link font-f">ENT</a>
+                                        </div>
+                                    </div>
+
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="../IMG/VETRINary.webp" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <a href="#" class="icon-link font-f">vetrinary</a>
+                                        </div>
+                                    </div>
+
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="../IMG/cardiology.webp" class="card-img-top" alt="...">
+                                        <div class="card-body">
+
+                                            <a href="#" class="icon-link font-f">Cardiology</a>
+                                        </div>
+                                    </div>
+
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="../IMG/eye care.webp" class="card-img-top" alt="...">
+                                        <div class="card-body">
+
+                                            <a href="#" class="icon-link font-f">Eye Care</a>
+                                        </div>
+                                    </div>
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="../IMG/home care.webp" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <a href="#" class="icon-link font-f">Home Care</a>
+                                        </div>
+                                    </div>
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="../IMG/fertility.webp" class="card-img-top" alt="...">
+                                        <div class="card-body">
+
+                                            <a href="#" class="icon-link font-f">Fertility</a>
+                                        </div>
+                                    </div>
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="../IMG/cosmetic.webp" class="card-img-top" alt="...">
+                                        <div class="card-body">
+
+                                            <a href="#" class="icon-link font-f">Cosmetic Surgery</a>
+                                        </div>
+                                    </div>
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="../IMG/lab.webp" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <a href="#" class="icon-link font-f">Laboratory</a>
+                                        </div>
+                                    </div>
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="../IMG/pharmacy.webp" class="card-img-top" alt="...">
+                                        <div class="card-body">
+
+                                            <a href="../HTML/Pharmacy-Details.html" class="icon-link font-f">Pharmacy</a>
+                                        </div>
+                                    </div>
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="..." class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <a href="#" class="icon-link font-f">comming soon</a>
+                                        </div>
+                                    </div>
+                                    <div class="card  align-items-center  p-3 py-3">
+                                        <img src="..." class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <a href="#" class="icon-link font-f">comming soon</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown ">
+                            <a class="nav-link dropdown-toggle txt-blck-blu font-f" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Doctors
+                            </a>
+                            <div class="dropdown-menu drs-dd-menu ps-2">
+                                <div class="d-flex bg-gradient-white-blu">
+                                    <ul class="dropdown-item w-40 list-unstyled">
+                                        <li><a class="dropdown-item font-f" href="#">Appointments</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Available Timings</a></li>
+                                        <li><a class="dropdown-item font-f" href="../HTML/Doctor Dashboard.html">Doctor Dashboard</a></li>
+                                        <li><a class="dropdown-item font-f" href="../HTML/Doctor Dashboard.html">Patients List</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Chat</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Invoices</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Profile Settings</a></li>
+                                    </ul>
+                                    <img src="../IMG/2 drs menu.webp" alt="" class="dropdown-item w-50">
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown text position-static" text-black>
+                            <a class="nav-link dropdown-toggle txt-blck-blu  font-f" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Patients
+                            </a>
+                            <div class="dropdown-menu pts-dd-menu ps-2 position-absolute">
+                                <div class="d-flex bg-gradient-white-blu">
+                                    <ul class="dropdown-item w-40 list-unstyled">
+                                        <li><a class="dropdown-item font-f" href="../HTML/Doctor Dashboard.html">Patient Dashboard</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Doctors Grid</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Doctors List</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Doctors Availability</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Booking</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Booking 1</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Booking 2</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Booking Popup</a></li>
+                                    </ul>
+                                    <ul class="dropdown-item w-40 list-unstyled">
+                                        <li><a class="dropdown-item font-f" href="#">Search Doctor 1</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Search Doctor 2</a></li>
+                                        <li><a class="dropdown-item font-f" href="../HTML/Doctor Dashboard.html">Doctor Profile 1</a></li>
+                                        <li><a class="dropdown-item font-f" href="../HTML/Doctor Dashboard.html">Doctor Profile 2</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Checkout</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Favorites</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Chat</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Profile Settings</a></li>
+                                    </ul>
+                                    <img src="../IMG/patient menu.webp" alt="" class="dropdown-item w-50">
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle txt-blck-blu font-f" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Pharmacy
+                            </a>
+                            <div class="dropdown-menu drs-dd-menu ps-2">
+                                <div class="d-flex bg-gradient-white-blu">
+                                    <ul class="dropdown-item w-40 list-unstyled">
+                                        <li><a class="dropdown-item font-f" href="../HTML/Pharmacy-Details.html">Pharmacy</a></li>
+                                        <li><a class="dropdown-item font-f" href="../HTML/Pharmacy-Details.html">Pharmacy Details</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Pharmacy Search</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Product</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Product Description</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Cart</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Product Checkout</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Payment Success</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Pharmacy Register</a></li>
+                                    </ul>
+                                    <img src="../IMG/drugs-menu.webp" alt="" class="dropdown-item w-50">
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown position-static">
+                            <a class="nav-link dropdown-toggle txt-blck-blu font-f" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Pages
+                            </a>
+                            <div class="dropdown-menu ps-2 position-absolute w-100">
+                                <div class="d-flex bg-gradient-white-blu">
+                                    <ul class="dropdown-item w-40 list-unstyled">
+                                        <li><a class="dropdown-item font-f" href="#">About Us</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Contact Us</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Hospitals</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Speciality</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Clinic</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Starter Page</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Pricing Plan</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">FAQ</a></li>
+                                    </ul>
+                                    <ul class="dropdown-item w-40 list-unstyled">
+                                        <li><a class="dropdown-item font-f" href="#">Login Email</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Login Phone</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Doctor Signup</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Patient Signup</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Forgot Password 1</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Forgot Password 2</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Email OTP</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Phone OTP</a></li>
+
+                                    </ul>
+                                    <ul class="dropdown-item w-40 list-unstyled">
+                                        <li><a class="dropdown-item font-f" href="#">Maintenance</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Coming Soon</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Terms & Conditions</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Privacy Policy</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Components</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Invoices</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Invoices View</a></li>
+                                    </ul>
+                                    <ul class="dropdown-item w-40 list-unstyled">
+                                        <li><a class="dropdown-item font-f" href="#">Voice Call</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">Video Call</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">404 Error</a></li>
+                                        <li><a class="dropdown-item font-f" href="#">500 Error</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown txt-blck-blu">
+                            <a class="nav-link dropdown-toggle txt-blck-blu font-f" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Blog
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item font-f" href="../HTML/Blog.html">Blog List</a></li>
+                                <li><a class="dropdown-item font-f" href="../HTML/Blog.html">Blog Grid</a></li>
+                                <li><a class="dropdown-item font-f" href="../HTML/Blog.html">Blog Details</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown txt-blck-blu">
+                            <a class="nav-link dropdown-toggle txt-blck-blu font-f" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Admin
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item font-f" href="#">Admin</a></li>
+                                <li><a class="dropdown-item font-f" href="#">Pharmacy Admin</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <div>
+                        <button class="btn icons-black-txt-2white-whitebg-2blu btn-md btn-outline-secondary rounded-circle p-3 h-60"
+                            type="button">
+                            <i class="fa-solid fa-magnifying-glass "></i>
+                        </button>
+                        <button class="btn icons-black-txt-2white-whitebg-2blu btn-md btn-outline-secondary rounded-circle p-3 h-60"
+                            type="button">
+                            <i class="fa-regular fa-bell"></i>
+                        </button>
+                        <button class="btn icons-black-txt-2white-whitebg-2blu btn-md btn-outline-secondary rounded-circle p-3 h-60"
+                            type="button">
+                            <i class="fa-solid fa-align-justify"></i>
+                        </button>
+                        <button class="btn btn-lg rounded-pill" type="button" style="padding:0;">
+                            <img src="../IMG/crazy-dr.webp" class="btn btn-lg rounded-circle"
+                                style="width:80px; height:65px;">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="footer">
+        <div class=" text-center w-100 m-1 py-5" style="height:150px;">
+            <i class="fa-solid fa-house" style="color: #74C0FC;"></i>
+            <i class="fa-solid fa-chevron-right" style="color: #74C0FC;"></i>
+            <span>Doctor</span>
+            <i class="fa-solid fa-chevron-right" style="color: #74C0FC;"></i>
+            <H3 class="text-center  fw-bold m-1">Dashboard</H3>
+        </div>
+    </section>
+
+    <section class="container d-flex position-relative">
+        <div class="card shadow-sm col-3 rounded-4 border ml-3" style="height:fit-content;">
+            <div class="rounded-4 border profile-crd p-5" style="height:150px;">
+                <div class=" text-center pb-3 w-100" style="margin-bottom: 40px;">
+                    <div class="profile-pic-container">
+                        <img src="../IMG/crazy-dr.webp" alt=""
+                            class="border border-white border-4 rounded-circle text-align-center"
+                            style="height:100px; width:100px;">
+                        <span class="status-badge bottom-0 end-0">
+                            <i class="fas fa-check-circle text-success bg-white rounded-circle"></i>
+                        </span>
+                    </div>
+                    <div class="profile-name position-sticky" style="top:1px;">
+                        <h5 class="mb-0 fw-bolder mt-3">Dr Edalin Hendry</h5>
+                        <p class="mb-1 text-muted mt-2" style="font-size: 0.8rem;">BDS, MDS-Oral & Maxillofacial
+                            Surgery
+                        </p>
+                        <span class="border rounded-1 border-2 text-muted p-2"><i class="fa-solid fa-circle"
+                                style="color: #2a34ee;"></i> Dentist</span>
+                        <div class="text-start pt-2">
+                            <label for="" class="form-label fw-bold f-16">Availability <span
+                                    class="text-danger">*</span></label>
+                            <div class="dropdown">
+                                <button class="btn btn-light shadow-sm dropdown-toggle text-muted" type="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    I am Available Now!
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">I am Available Now!</a></li>
+                                    <li><a class="dropdown-item" href="#">Not Available</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <ul class="nav flex-column text-start" style="padding-top: 250px;">
+                <li class="nav-item">
+                    <a class="nav-link active text-black" aria-current="page" href="#">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-bell"></i>
+                        Requests
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        Appointments
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-regular fa-clock"></i>
+                        Available Timings
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-user-injured"></i>
+                        My Patients
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-briefcase"></i>
+                        Specialties & Services
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-regular fa-star"></i>
+                        Reviews
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-users"></i>
+                        Accounts
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                        Invoices
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-regular fa-money-bill-1"></i>
+                        Payout Settings
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-regular fa-comments"></i>
+                        Message
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-cubes"></i>
+                        Blog
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-cog"></i>
+                        Profile Settings
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Social Media
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-key"></i>
+                        Change Password
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-black" href="#">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        Logout
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+        <div class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+            <div class="row pt-2" style="width:100%">
+                <div class="col-lg-3 col-md-6" style="width: fit-content; height: fit-content; margin:10px;">
+                    <div class="card rounded-4 border pb-2 mb-2" style="height:fit-content;">
+                        <div class="d-flex justify-content-between px-2 py-1">
+                            <div class="align-items">
+                                <p class="text-muted mb-1 f-16">Total Patient</p>
+                                <h4 class="mb-1 fs-3">978</h4>
+                                <p class="text-green"><i class="fa-solid fa-arrow-up text-success"></i> 15% From
+                                    Last
+                                    Week</p>
+                            </div>
+                            <div class="icon-box">
+                                <i class="fa-solid fa-user-injured fa-2xl py-3"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card rounded-4 border pb-2 mb-2" style="height:fit-content;">
+                        <div class="d-flex justify-content-between px-2 py-1">
+                            <div class=" align-items">
+                                <p class="text-muted mb-1 f-16">Patients Today</p>
+                                <h4 class="mb-1 fs-3">80</h4>
+                                <p class="text-danger"><span><i class="fa-solid fa-arrow-down text-danger"></i></span>
+                                    15% From Yesterday</p>
+                            </div>
+                            <div class="icon-box">
+                                <i class="fa-solid fa-user-injured fa-2xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card rounded-4 border pb-2 mb-2" style="height:fit-content;">
+                        <div class="d-flex justify-content-between px-2 py-1">
+                            <div class=" align-items">
+                                <p class="text-muted mb-1 f-16">Appointments Today</p>
+                                <h4 class="mb-1 fs-3">978</h4>
+                                <p class="text-success"><span><i class="fa-solid fa-arrow-up text-success"></i></span>
+                                    20% From Yesterday</p>
+                            </div>
+                            <div class="icon-box">
+                                <i class="fa-solid fa-calendar-days fa-2xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card col-8 rounded-4 border"
+                    style="height: fit-content; width:fit-content; margin-left:2px;">
+                    <div class="w-100">
+                        <div class="d-flex justify-content-between align-items-center w-100 align-middle">
+                            <h5 class="mb-0 f-16 fw-bold">Appointment</h5>
+                            <div class="dropdown">
+                                <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button"
+                                    id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Last 7 Days
+                                </button>
+                                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                    <li><a class="dropdown-item" href="#">Last 30 Days</a></li>
+                                    <li><a class="dropdown-item" href="#">Last Year</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <hr>
+                        <ul class="list-group border-0">
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <div class="d-flex align-items-center">
+                                    <img src="../IMG/Adrian.webp" alt="Adrian Marshall" class="rounded-4 me-3"
+                                        style="width:45px; height:40px;">
+                                    <div>
+                                        <small class="text-primary f-16">#Apt0001</small>
+                                        <p class="mb-0 fw-bold f-16">Adrian Marshall</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <span class="text-muted me-3 f-16">11 Nov 2024 10.45 AM</span>
+                                    <span class="badge bg-primary me-3 ">General</span>
+                                    <button class="btn btn-sm btn-outline-success me-1 rounded-circle f-16"><i
+                                            class="fas fa-check  bg-white-2-green-txt-2-white"></i></button>
+                                    <button class="btn btn-sm btn-outline-danger rounded-circle f-16"><i
+                                            class="fas fa-times"></i></button>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-group border-0">
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <div class="d-flex align-items-center">
+                                    <img src="../IMG/kelly.webp" alt="" class="rounded-4 me-3"
+                                        style="width:45px; height:40px;">
+                                    <div>
+                                        <small class="text-primary f-16">#Apt0002</small>
+                                        <p class="mb-0 fw-bold f-16">Kelly Stevens</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <span class="text-muted me-3 f-16">10 Nov 2024 11.00 AM</span>
+                                    <span class="badge bg-primary me-3 ">Clinic Consulting</span>
+                                    <button class="btn btn-sm btn-outline-success me-1 rounded-circle"><i
+                                            class="fas fa-check"></i></button>
+                                    <button class="btn btn-sm btn-outline-danger rounded-circle"><i
+                                            class="fas fa-times"></i></button>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-group border-0">
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <div class="d-flex align-items-center">
+                                    <img src="../IMG/Samuel.webp" alt="" class="rounded-4 me-3"
+                                        style="width:45px; height:40px;">
+                                    <div>
+                                        <small class="text-primary">#Apt0003</small>
+                                        <p class="mb-0 fw-bold">Samuel Anderson</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <span class="text-muted me-3">03 Nov 2024 02.00 PM</span>
+                                    <span class="badge bg-primary me-3">General</span>
+                                    <button class="btn btn-sm btn-outline-success me-1 rounded-circle"><i
+                                            class="fas fa-check"></i></button>
+                                    <button class="btn btn-sm btn-outline-danger rounded-circle"><i
+                                            class="fas fa-times"></i></button>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-group border-0">
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <div class="d-flex align-items-center">
+                                    <img src="../IMG/catherine.webp" alt="" class="rounded-4 me-3"
+                                        style="width:45px; height:40px;">
+                                    <div>
+                                        <small class="text-primary">#Apt0004</small>
+                                        <p class="mb-0 fw-bold">Catherine Griffin</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <span class="text-muted me-3 f-16">01 Nov 2024 04.00 PM</span>
+                                    <span class="badge bg-primary me-3 ">General</span>
+                                    <button class="btn btn-sm btn-outline-success me-1 rounded-circle"><i
+                                            class="fas fa-check"></i></button>
+                                    <button class="btn btn-sm btn-outline-danger rounded-circle"><i
+                                            class="fas fa-times"></i></button>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="list-group border-0">
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <div class="d-flex align-items-center">
+                                    <img src="../IMG/Robert.webp" alt="" class="rounded-4 me-3"
+                                        style="width:45px; height:40px;">
+                                    <div>
+                                        <small class="text-primary">#Apt0005</small>
+                                        <p class="mb-0 fw-bold">Robert Hutchinson</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <span class="text-muted me-3 f-16">28 Oct 2024 05.30 PM</span>
+                                    <span class="badge bg-primary me-3">General</span>
+                                    <button class="btn btn-sm btn-outline-success me-1 rounded-circle"><i
+                                            class="fas fa-check"></i></button>
+                                    <button class="btn btn-sm btn-outline-danger rounded-circle"><i
+                                            class="fas fa-times"></i></button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row d-flex pt-2" style="width:100%">
+                <div class="pt-2 shadow-sm rounded-4 flex-column" style="width: 45%;">
+                    <div class="pr-1 shadow-sm rounded-4" style="width:fit-content;">
+                        <div class="d-flex">
+                            <h6 class="text-start fw-bold">Weekly Overview</h6>
+                            <h6 class="text-end fw-bold">Mar 14 - Mar 21</h6>
+                        </div>
+                        <div>
+                            <button>Revenue</button>
+                            <button>Appointments</button>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <canvas id="myChart" style="width:100%;max-width:450; height: 245px;"
+                                class="d-flex"></canvas>
+                        </div>
+                    </div>
+                    <div class="card mt-4" style="width:fit-content; height:fit-content;">
+                        <div class="d-flex justify-content-between align-items-center w-100 align-middle">
+                            <h5 class="mb-0 f-16 fw-bold">Recent Patients</h5>
+                            <div class="dropdown">
+                                <button class="btn btn-sm btn-outline-secondary dropdown-toggle f-16" type="button">
+                                    <a href=#>View All</a>
+                                </button>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="row g-4 border-0">
+                            <div class="d-flex justify-content-evenly" >
+                                <div class="card p-3 m-3 border-0 bg-secondary-subtle" style="width:40%; height:fit-content;">
+                                    <div class=" align-items-center">
+                                        <img src="../IMG/Adrian.webp" class="rounded-3 me-3"
+                                            alt="" style="width: 40px; height: 40px;">
+                                        <div class="w-100">
+                                            <h5 class="card-title mb-0 fw-bold" style="font-size:small;">Adrian Marshall</h5>
+                                            <p class="card-text text-primary mb-0" style="font-size:smaller;">Patient ID: P0001</p>
+                                        </div>
+                                    </div>
+                                    <hr class="mt-3 mb-2">
+                                    <p class="card-text fw-bold small p-1" style="font-size:smaller;">Last Appointment 15 Mar 2024</p>
+                                </div>
+                                <div class="card p-3 m-3 border-0 bg-secondary-subtle" style="width:40%; height:fit-content;">
+                                    <div class="align-items-center">
+                                        <img src="../IMG/kelly.webp" class="rounded-3 me-3"
+                                            alt="" style="width: 40px; height: 40px;">
+                                        <div  class="w-100">
+                                            <h5 class="card-title mb-0 fw-bold" style="font-size:small;">Kelly Stevens</h5>
+                                            <p class="card-text text-primary mb-0" style="font-size:smaller;">Patient ID: P0002</p>
+                                        </div>
+                                    </div>
+                                    <hr class="mt-3 mb-2">
+                                    <p class="card-text fw-bold small p-1" style="font-size:small;">Last Appointment 13 Mar 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex flex-column shadow-sm rounded-4" style="width: 50%;">
+                    <div class="card bg-primary py-2" style=" height:fit-content; width:100%;">
+                        <p class="fw-bolder text-white pt-2 px-3">Upcoming Appointments</p>
+                        <div class="d-flex align-items-center justify-content-space-between">
+                            <img src="../IMG/Adrian.webp" alt="Adrian Marshall" class="rounded-4"
+                                style="width:60px; height:60px; margin-left:3%;">
+                            <p class="text-white px-3" style="width: max-content;">
+                                #Apt0001
+                                <span class=" fw-bold text-white px-3">Adrian Marshall</span>
+                            </p>
+                            <p class="text-white col-3">
+                                General Visit
+                                <span class="text-white">Today, 10:45 AM</span>
+                            </p>
+                        </div>
+                        <hr>
+                        <p class="d-flex py-2" style="height:fit-content;">
+                            <button
+                                class="f-16 icon-button btn text-light d-flex align-items-center justify-content-center"
+                                type="button">
+                                <img src="../IMG/record.svg">
+                                Video Appointment
+                            </button>
+                            <span class="align-content-left d-flex ms-5">
+                                <button class="f-16 icon-button btn btn-light rounded-pill pl-2" type="button">
+                                    Chat Now
+                                </button>
+                                <button class="f-16 icon-button btn btn-light rounded-pill " type="button">
+                                    Start Appointment
+                                </button>
+                            </span>
+                        </p>
+
+                    </div>
+                    <div class="card shadow-sm w-100" style=" height: fit-content; margin:10px;">
+                        <div class="border-bottom d-flex justify-content-between align-items-center p-2">
+                            <h5 class="mb-0">Recent Invoices</h5>
+                            <div class="dropdown">
+                                <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button"
+                                    id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Last 7 Days
+                                </button>
+                                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                    <li><a class="dropdown-item" href="#">Last 30 Days</a></li>
+                                    <li><a class="dropdown-item" href="#">Last Year</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <ul class="list-group border-0 pb-2">
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <img src="../IMG/Adrian.webp" alt="Adrian Marshall" class="rounded-4 me-3"
+                                    style="width:45px; height:40px;">
+                                <div>
+                                    <p class="mb-0  fw-bold f-16">Adrian</p>
+                                    <small class="text-primary f-16">#Apt0001</small>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Amount</small>
+                                    <p class="mb-0 text-muted f-16">$450</p>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Paid On</small>
+                                    <p class="mb-0 text-muted f-16">11 Nov 2024</p>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-sm bg-light-subtle me-1 rounded-circle">
+                                        <i class="fa-solid fa-eye"></i></button>
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <img src="../IMG/kelly.webp" alt="" class="rounded-4 me-3"
+                                    style="width:45px; height:40px;">
+                                <div>
+                                    <p class="mb-0f-16 fw-bold">Kelly</p>
+                                    <small class=" f-16 text-primary">#Apt0002</small>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Amount</small>
+                                    <p class="mb-0 text-muted f-16">$500</p>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Paid On</small>
+                                    <p class="mb-0 text-muted f-16">10 Nov 2024</p>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-sm bg-light-subtle rounded-circle">
+                                        <i class="fa-solid fa-eye"></i></button>
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <img src="../IMG/Samuel.webp" alt="" class="rounded-4 me-3"
+                                    style="width:45px; height:40px;">
+                                <div>
+                                    <p class="mb-0 fw-bold f-16">Samuel</p>
+                                    <small class="text-primary f-16">#Apt0003</small>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Amount</small>
+                                    <p class="mb-0 text-muted f-16">$500</p>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Paid On</small>
+                                    <p class="mb-0 text-muted f-16">10 Nov 2024</p>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-sm bg-light-subtle rounded-circle">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <img src="../IMG/catherine.webp" alt="" class="rounded-4 me-3"
+                                    style="width:45px; height:40px;">
+                                <div>
+                                    <p class="mb-0 fw-bold">Catherine</p>
+                                    <small class="text-primary">#Apt0004</small>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Amount</small>
+                                    <p class="mb-0 text-muted f-16">$320</p>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Paid On</small>
+                                    <p class="mb-0 text-muted f-16">03 Nov 2024</p>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-sm bg-light-subtle rounded-circle">
+                                        <i class="fa-solid fa-eye"></i></button>
+                                </div>
+                            </li>
+                            <li class="list-group-item d-flex align-items-center justify-content-between border-0">
+                                <img src="../IMG/Robert.webp" alt="" class="rounded-4 me-3"
+                                    style="width:45px; height:40px;">
+                                <div>
+                                    <p class="mb-0 fw-bold">Robert</p>
+                                    <small class="text-primary">#Apt0005</small>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Amount</small>
+                                    <p class="mb-0 text-muted f-16">$380</p>
+                                </div>
+                                <div>
+                                    <small class="text-muted f-16">Paid On</small>
+                                    <p class="mb-0 text-muted f-16">28 OCT 2024</p>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-sm bg-light-subtle rounded-circle">
+                                        <i class="fa-solid fa-eye"></i>
+                                    </button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row pt-2" style="width:100%">
+                <div class="card shadow-sm w-50" style=" height: fit-content; margin:10px;">
+                    <div class="border-bottom d-flex justify-content-between align-items-center p-2">
+                        <h5 class="mb-0">Notifications</h5>
+                        <div class="dropdown">
+                            <button class="btn btn-sm btn-outline-secondary dropdown-toggle" type="button"
+                                id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                Last 7 Days
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                <li><a class="dropdown-item" href="#">Last 30 Days</a></li>
+                                <li><a class="dropdown-item" href="#">Last Year</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <ul class="list-group border-0 pb-2">
+                        <li class="list-group-item d-flex align-items-center justify-content-start border-0">
+                            <div class="rounded-3 bg-secondary-subtle p-2 mr-3">
+                                <i class="fa-solid fa-bell" style="color: #8e69fc;"></i>
+                            </div>
+                            <div class="ml-3">
+                                <p>Booking Confirmed on <span class="fw-bold">21 Mar 2024</span> 10:30 AM</p>
+                                <p>Just now</p>
+
+                            </div>
+                        </li>
+                        <li class="list-group-item d-flex align-items-center justify-content-start border-0">
+                            <div class="rounded-3 bg-secondary-subtle p-2 mr-1">
+                                <i class="fa-solid fa-star" style="color: #73a1fc;"></i>
+                            </div>
+                            <div>
+                                <p>You have a <span class="fw-bold">New</span> Review for your Appointment</p>
+                                <p>5 Days ago</p>
+
+                            </div>
+
+                        </li>
+                        <li class="list-group-item d-flex align-items-center justify-content-start border-0">
+                            <div class="rounded-3 bg-secondary-subtle p-2 mr-1">
+                                <i class="fa-solid fa-calendar-check" style="color: #fb4b4b;"></i>
+                            </div>
+                            <div>
+                                <p>You have Appointment with <span class="fw-bold">Ahmed</span> by 01:20 PM</p>
+                                <p>12:55 PM</p>
+
+                            </div>
+
+                        </li>
+                        <li class="list-group-item d-flex align-items-center justify-content-start border-0">
+                            <div class="rounded-3 bg-secondary-subtle p-2 mr-1">
+                                <i class="fa-solid fa-money-bill-1-wave" style="color: #FFD43B;"></i>
+                            </div>
+                            <div>
+                                <p>Sent an amount of <span class="fw-bold">$200</span> for an Appointment by 01:20
+                                    PM
+                                </p>
+                                <p>2 Days ago</p>
+                            </div>
+
+                        </li>
+                        <li class="list-group-item d-flex align-items-center justify-content-staart border-0">
+                            <div class="rounded-3 bg-secondary-subtle p-2 mr-1">
+                                <i class="fa-solid fa-star" style="color: #73a1fc;"></i>
+                            </div>
+                            <div>
+                                <p>You have a <span class="fw-bold">New</span> Review for your Appointment</p>
+                                <p>5 Days ago</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card shadow-sm" style="width:fit-content; height:fit-content; margin:10px;">
+                    <div class="d-flex justify-content-between align-items-center py-1 px-3 border-bottom">
+                        <h4 class="mb-0 fw-bold f-16">Clinics & Availability</h4>
+                    </div>
+                    <div class="g-4 px-auto pb-2">
+                        <div class="col-md-12 p-2">
+                            <div class="p-2 border rounded bg-secondary-subtle">
+                                <div class=" me-3 rounded d-flex align-items-evenly justify-content-left">
+                                    <img src="../IMG/sofi clinic.webp" alt="" class="img-fluid rounded pb-1"
+                                        style="width: 40px; height: 40px;">
+                                    <p class="fw-bold">Sofi's Clinic</p>
+                                    <p >$900</p>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <p class="text-primary">Tue :07:00 AM - 09:00 PM</p>
+                                        <p class="text-primary">Wed :07:00 AM - 09:00 PM</p>
+                                    </div>
+                                <button class="border-0 rounded-4 mb-3">Change</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-12 p-2">
+                            <div class="p-2 border rounded bg-secondary-subtle">
+                                <div class=" me-3 rounded d-flex align-items-center justify-content-left">
+                                    <img src="../IMG/famil dentist clinic.webp" alt="" class="img-fluid rounded pb-1"
+                                        style="width: 40px; height: 40px;">
+                                    <p class="fw-bold">The Family Dentistry Clinic</p>
+                                    <p >$900</p>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <div>
+                                        <p class="text-primary">Sat :07:00 AM - 09:00 PM</p>
+                                        <p class="text-primary">Tue :07:00 AM - 09:00 PM</p>
+                                    </div>
+                                    <button class="border-0 rounded-4 mb-3">Change</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <row class="d-flex container justify-content-center">
+            <div class="row footer-col col-8 ">
+                <div class="col-2 mx-2 my-2 p-2">
+                    <p class="text-black fw-semibold">Company</p>
+                    <p><a href="" class="w-100 f-16 text-black text-decoration-none" alt="">About</a></p>
+                    <p><a href="" class="w-100 f-16 text-black text-decoration-none" alt="">Features</a></p>
+                    <p><a href="" class="w-100 f-16 text-black text-decoration-none" alt="">Works</a></p>
+                    <p><a href="" class="w-100 f-16 text-black text-decoration-none" alt="">Careers</a></p>
+                    <p> <a href="" class="w-100 f-16 text-black text-decoration-none" alt="">Locations</a></p>
+                </div>
+                <div class="footer-col col-2 mx-75 my-2 p-2">
+                    <p class="text-black fw-semibold">Treatments</p>
+                    <p><a href="" class="w-100 f-16 text-black text-decoration-none" alt="">Dental</a> </p>
+                    <p><a href="" class="w-100 f-16 text-black text-decoration-none" alt="">Cardiac</a></p>
+                    <p><a href="" class="w-100 f-16 text-black text-decoration-none" alt="">Spinal Cord</a></p>
+                    <p><a href="" class="w-100 f-16 text-black text-decoration-none" alt="">Hair Growth</a></p>
+                    <p><a href="" class="w-100 f-16 text-black text-decoration-none" alt="">Anemia & Disorder</a></p>
+                </div>
+                <div class="footer-col col-2 mx-75 my-2 p-2">
+                    <p class="text-black fw-semibold">Specialities</p>
+                    <p><a href="" class="text-black text-decoration-none" alt="">Transplant</a></p>
+                    <p><a href="" class="text-black text-decoration-none" alt="">Cardiologist</a></p>
+                    <p><a href="" class="text-black text-decoration-none" alt="">Oncology</a></p>
+                    <p><a href="" class="text-black text-decoration-none" alt="">Pediatrics</a></p>
+                    <p><a href="" class="text-black text-decoration-none" alt="">Gynacology</a></p>
+                </div>
+                <div class="footer-col col-2 mx-75 my-2 p-2">
+                    <p class="text-black fw-semibold">Utilities</p>
+                    <p><a href="" class="text-black text-decoration-none" alt="">Pricing</a></p>
+                    <p><a href="" class="text-black text-decoration-none" alt="">Contact</a></p>
+                    <p><a href="" class="text-black text-decoration-none" alt="">Request A Quote</a></p>
+                    <p><a href="" class="text-black text-decoration-none" alt="">Premium Membership</a></p>
+                    <p> <a href="" class="text-black text-decoration-none" alt="">Integrations</a></p>
+                </div>
+            </div>
+            <div class="footer-col col-3 m-1 p-3">
+                <p class="fw-semibold">Newsletter</p>
+                <div>
+                    <p>Subscribe & Stay Updated from the Doccure</p>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" type="submit">Search
+                            <div class="code-rain"></div>
+                        </button>
+                    </form>
+                </div>
+                <div>
+                    <p>Connect With Us</p>
+                    <div class="ms-1 social col justify-content-start">
+                        <button class="rounded-circle border p-2 wit-bg-2-blu-bg">
+                            <i class="fa-brands fa-facebook"></i></button>
+                        <button class="ms-1 rounded-circle border p-2 wit-bg-2-blu-bg">
+                            <i class=" fa-brands fa-x-twitter"></i>
+                        </button>
+                        <button class="ms-1 rounded-circle border p-2 wit-bg-2-blu-bg">
+                            <i class=" fa-brands fa-instagram"></i>
+                        </button>
+                        <button class="ms-1 rounded-circle border p-2 wit-bg-2-blu-bg">
+                            <i class=" fa-brands fa-linkedin"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            </div>
+        </row>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/iconsax-font-icon@1.1.0/fantasticonrc.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+        integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+    <script>
+        $('.custom1').owlCarousel({
+            animateOut: 'slideOutDown',
+            animateIn: 'flipInX',
+            items: 1,
+            margin: 30,
+            stagePadding: 30,
+            smartSpeed: 450
+        });
+    </script>
+    <script>
+        $(document).ready(function () {
+            $(".owl-carousel").owlCarousel();
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/circletype@2.3.0/dist/circletype.min.js"></script>
+    <script>
+        const text = document.getElementById('text')
+        const rotate = new CircleType(text).radius(50)
+
+        window.addEventListener('scroll', function () {
+            text.style.transform = 'rotate(' + (window.scrollY * 0.15) + 'deg)'
+        })
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+        integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flickity@3.0.0/dist/flickity.pkgd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flickity/3.0.0/flickity.pkgd.min.js"
+        integrity="sha512-achKCfKcYJg0u0J7UDJZbtrffUwtTLQMFSn28bDJ1Xl9DWkl/6VDT3LMfVTo09V51hmnjrrOTbtg4rEgg0QArA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="jquery.min.js"></script>
+    <script src="owlcarousel/owl.carousel.min.js"></script>
+    <script>$('.owl-carousel').owlCarousel({
+            loop: true,
+            margin: 10,
+            nav: true,
+            responsive: {
+                0: {
+                    items: 1
+                },
+                600: {
+                    items: 3
+                },
+                1000: {
+                    items: 5
+                }
+            }
+        })</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js">
+    </script>
+    <script>
+
+
+        const ctx = document.getElementById('myChart');
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['M', 'T', 'W', 'T', 'F', 'S', 'S'],
+                datasets: [{
+                    data: [50, 40, 15, 45, 35, 50, 65],
+                    backgroundColor: [
+                        '#0d6efd',
+                        '#0d6efd',
+                        '#0d6efd',
+                        '#f4b400',
+                        '#0d6efd',
+                        '#0d6efd',
+                        '#0d6efd'
+                    ],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+    </script>
+</body>
